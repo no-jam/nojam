@@ -36,4 +36,4 @@ feature is in both editions. See https://nojam.io/docs/editions/.
 Nojam is © 2026 I.M. PR Inc. and is made available under the Business Source License 1.1: see
 [LICENSE](LICENSE) and [NOTICE](NOTICE). Third-party software it includes is listed in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). For Enterprise licences and other arrangements,
-contact info@impr.ca.
+contact hello@nojam.io.
