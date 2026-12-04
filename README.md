@@ -13,7 +13,7 @@ It is one small, self-hosted program: a server, runners, and PostgreSQL.
 
 ## Releases
 
-**Current release: [Nojam 1.0.0](https://github.com/no-jam/nojam/releases/tag/v1.0.0)**, 4 December 2026.
+**Current release: [Nojam 1.0.1](https://github.com/no-jam/nojam/releases/tag/v1.0.1)**, 4 December 2026.
 
 Each [release](https://github.com/no-jam/nojam/releases) holds:
 - binaries for Linux (amd64, arm64) and macOS (arm64);
